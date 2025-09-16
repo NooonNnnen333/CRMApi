@@ -6,7 +6,7 @@ namespace WebApplication1.Entitys;
 
 /* Для работников компании. Сотрудники будут непосредственно работать с клиентами */
 [Table("users")]
-public class Users
+public class users
 {
     [Key]
     [DatabaseGenerated(DatabaseGeneratedOption.Identity)]

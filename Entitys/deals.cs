@@ -23,7 +23,7 @@ public class deals
     [ForeignKey("users")]
     [Column("user_id")]
     public int userId { get; set; }
-    public Users User { get; set; }
+    public users User { get; set; }
 
     /* Название/краткое описание сделки */
     [Column("title")]
@@ -50,4 +50,9 @@ public class deals
     /* Фактическая дата закрытия */
     [Column("close_date_fact")]
     public DateOnly? closeDateFact { get; set; }
+    
+    
+    
+    
 }
+
